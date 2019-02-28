@@ -1,3 +1,20 @@
+# 2019-02-28
+
+
+## Vad jag har gjort idag
+* Arbetat på sida där alla bloggar listas.
+* Lagt till möjlighet att lägga till bildlänkar till inlägg.
+
+
+## Vilka problem jag har haft
+* Vet inte riktigt hur bilderna ska presenteras i inläggen.
+
+
+## Vad jag ska göra nästa gång
+* Göra färdigt blogglistan.
+* Lägga till möjligheter för att redigera och ta bort inlägg.
+
+
 # 2019-02-21
 
 ## Vad jag har gjort idag
