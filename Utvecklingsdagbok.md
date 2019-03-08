@@ -1,5 +1,20 @@
-# 2019-02-28
+# 2019-03-08
 
+## Vad jag har gjort idag
+* Lagt till möjligheten att redigera och ta bort inlägg.
+* Färdigställt en sida som listar alla bloggar i databasen.
+
+
+## Vilka problem jag haft
+* Idag flöt kodandet på bra och jag stötte inte på några moment där jag fastnade.
+
+
+## Vad jag ska göra nästa gång
+* Rita sekvensdiagram.
+* Skapa en profilsida.
+
+
+# 2019-02-28
 
 ## Vad jag har gjort idag
 * Arbetat på sida där alla bloggar listas.
