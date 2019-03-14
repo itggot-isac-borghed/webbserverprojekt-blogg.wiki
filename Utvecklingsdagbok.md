@@ -1,3 +1,17 @@
+# 2019-03-14
+
+## Vad jag har gjort idag
+* Delat upp app.rb i en model och en controller.
+* Lagt till funktionalitet för att ladda upp bilder tillsammans med inläggen.
+
+## Vilka problem har jag haft
+* Inläggsbilder visas endast när man kollar på sin egen blogg men inte när man kollar på andras.
+* Redigering av inlägg har slutat fungera.
+
+## Vad jag ska göra nästa gång
+* Fixa editfunktionen.
+* Rita sekvensdiagram.
+
 # 2019-03-08
 
 ## Vad jag har gjort idag
