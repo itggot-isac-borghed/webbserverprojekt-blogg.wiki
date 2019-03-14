@@ -1,6 +1,7 @@
 # 2019-03-14
 
 ## Vad jag har gjort idag
+* Lagt till säkerhet så att man exempelvis inte kan ta bort inlägg utan att vara inloggad.
 * Delat upp app.rb i en model och en controller.
 * Lagt till funktionalitet för att ladda upp bilder tillsammans med inläggen.
 
