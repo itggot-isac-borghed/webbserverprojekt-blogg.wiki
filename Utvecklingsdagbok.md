@@ -1,3 +1,17 @@
+# 2019-03-15
+
+## Vad jag har gjort idag
+* Lagt till möjlighet att redigera profil samt gjort så att andra kan se varandras profiler.
+* Lagat funktionalitet för att redigera inlägg
+* Fixat så att man kan se bilder på andras inlägg.
+
+## Vilka problem jag har haft
+* Allt har gått bra idag.
+
+## Vad jag ska göra nästa gång
+* Göra färdigt sekvensdiagram och fixa mitt er-diagram.
+
+
 # 2019-03-14
 
 ## Vad jag har gjort idag
