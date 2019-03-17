@@ -9,7 +9,7 @@
 
 ## Vad som kan förbättras (blir ingen nästa gång)
 * Lägga till en funktion som ger slumpmässiga namn till alla bilder som läggs upp så att två bilder som laddats upp med samma namn kan finnas på bloggsidan.
-* Profilsidan är inte särskilt detaljerad och skulle exempelvis kunna bland annat kunna innehålla en profilbild, samt möjligheter för att ändra sitt lösenord, sin mailadress etc.
+* Profilsidan är inte särskilt detaljerad och skulle  kunna bland annat kunna innehålla en profilbild, samt möjligheter för att ändra sitt lösenord, sin mailadress etc.
 * Lägga till mer komplexitet till registreringssidan så att man exempelvis behöver repetera sitt lösenord och sin mailadress för att undvika att något går snett.
 * Just nu kan inlägg vara en bokstav långa. För att undvika att databasen blir fylld av spam borde det finnas en annan minimigräns än null på inläggens längd.
 
